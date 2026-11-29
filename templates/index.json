@@ -15,112 +15,308 @@
         "hero_image": "shopify://shop_images/promo-1-1.png",
         "eyebrow": "Magazine — Édition limitée",
         "hero_title": "Listen|Magazine",
-        "product": "",
+        "product": "n-01",
         "price_display": "25 €",
         "show_edition_badge": false,
         "edition_label": "Édition limitée",
         "cta_url": "",
         "cta_label": "Commander maintenant",
-        "release_date": "Sortie — 20 juin"
+        "release_date": "Sortie le 28 novembre"
       }
     },
     "about": {
       "type": "about",
       "settings": {
-        "section_number": "N°0",
-        "eyebrow": "À propos dU N°0",
-        "manifesto": "<p>LE N°0 est le manifeste du magazine. Tiré à 100 exemplaires, pas un de plus.</p><p>Un an de photos. Un voyage qui part d'un hangar à Saint-Denis, traverse la Belgique et finit au fond d'un disquaire d'Okinawa.</p><p>C'est le numéro le plus intimiste qu'il y aura. Celui où vous apprendrez à me connaître, et à voir ma vision de la musique.</p><p>Ce magazine est un objet éditorial brut et vivant.  Un geste culturel : rare, sincère, fait pour durer.</p>",
+        "section_number": "N°1",
+        "eyebrow": "À propos du N°1",
+        "manifesto": "<p>Le N°1 ouvre le deuxième chapitre de la série Hybridation.</p><p>94 pages, deux obsessions : le R&B et la diaspora. Za Kweli en couverture, et autour d'elle celles et ceux qui font vivre ces scènes en France.</p><p>Plus de voix, plus de plumes, plus de regards : artistes, journalistes et photographes ont construit ce numéro avec nous.</p><p>Ce magazine est un objet éditorial brut et vivant. Un geste culturel : rare, sincère, fait pour durer.</p>",
         "format_description": "",
         "instagram": "",
         "tiktok": ""
       }
     },
-    "contributors": {
+    "contributors_n1": {
       "type": "contributors",
       "blocks": {
-        "contributor-1": {
+        "n1-contributor-1": {
           "type": "contributor",
           "settings": {
-            "image": "shopify://shop_images/8.png",
-            "name": "PHÄNTHOM",
-            "role": "ARTISTE",
-            "url": "https://www.instagram.com/phantyyyy/"
+            "name": "Za Kweli",
+            "role": "Auteure-compositrice, réalisatrice et danseuse"
           }
         },
-        "contributor-2": {
+        "n1-contributor-2": {
           "type": "contributor",
           "settings": {
-            "image": "shopify://shop_images/Image_1.png",
-            "name": "JAHÏEM SOLO",
-            "role": "ARTISTE",
-            "url": "https://www.instagram.com/jahiemsolo/"
+            "name": "Jazzflo",
+            "role": "Filmmaker, photographe, producer"
           }
         },
-        "contributor-3": {
+        "n1-contributor-3": {
           "type": "contributor",
           "settings": {
-            "image": "shopify://shop_images/I_m_that_director_Merci_big_mayltel_pour_les_photos.jpg",
-            "name": "David Diarassouba",
-            "role": "Réalisateur",
-            "url": "https://www.instagram.com/daviddiarrassoubaa/"
+            "name": "Kyma",
+            "role": ""
           }
         },
-        "contributor-4": {
+        "n1-contributor-4": {
           "type": "contributor",
           "settings": {
-            "image": "shopify://shop_images/jay_the_host.jpg",
-            "name": "JAYTHEHOST",
-            "role": "MAnager de jahÏem et et fondateur du média RNBRENAISSANCE",
-            "url": "https://www.instagram.com/itsjaythehost/"
+            "name": "Alexine & Maya",
+            "role": "Cofondatrices et curatrices du média NEXT2B"
           }
         },
-        "contributor_T4NqHa": {
+        "n1-contributor-5": {
           "type": "contributor",
           "settings": {
-            "image": "shopify://shop_images/page_2.png",
-            "name": "Mounir haddad",
-            "role": "Fondateur de la marque Brique",
-            "url": ""
+            "name": "La Saomera",
+            "role": "Groupe"
           }
         },
-        "contributor_EMJFjd": {
+        "n1-contributor-6": {
           "type": "contributor",
           "settings": {
-            "image": "shopify://shop_images/5B86E85D-3B2F-43F4-B8B4-56A5B6B55F30.jpg",
-            "name": "SOUANE",
-            "role": "curatrice et live reporter du média \"DIGGERs\"",
+            "name": "Clémence Padou",
+            "role": "Manageuse de La Saomera"
+          }
+        },
+        "n1-contributor-7": {
+          "type": "contributor",
+          "settings": {
+            "name": "Safya & Nji",
+            "role": "R&B Experience"
+          }
+        },
+        "n1-contributor-8": {
+          "type": "contributor",
+          "settings": {
+            "name": "Armel Bizzman",
+            "role": "Meet The Bizz"
+          }
+        },
+        "n1-contributor-9": {
+          "type": "contributor",
+          "settings": {
+            "name": "Almighty Versa",
+            "role": "Artiste"
+          }
+        },
+        "n1-contributor-10": {
+          "type": "contributor",
+          "settings": {
+            "name": "David Ellena",
+            "role": "Manager d'Almighty Versa"
+          }
+        },
+        "n1-contributor-11": {
+          "type": "contributor",
+          "settings": {
+            "name": "Stella Francavilla",
+            "role": "Cheffe de projet d'Almighty Versa"
+          }
+        },
+        "n1-contributor-12": {
+          "type": "contributor",
+          "settings": {
+            "name": "Ana",
+            "role": "Artiste"
+          }
+        },
+        "n1-contributor-13": {
+          "type": "contributor",
+          "settings": {
+            "name": "Celia",
+            "role": "Session 32"
+          }
+        },
+        "n1-contributor-14": {
+          "type": "contributor",
+          "settings": {
+            "name": "Musanga",
+            "role": "Session 32"
+          }
+        },
+        "n1-contributor-15": {
+          "type": "contributor",
+          "settings": {
+            "name": "Nsayee",
+            "role": ""
+          }
+        },
+        "n1-contributor-16": {
+          "type": "contributor",
+          "settings": {
+            "name": "Laure",
+            "role": "Diasporâs"
+          }
+        },
+        "n1-contributor-17": {
+          "type": "contributor",
+          "settings": {
+            "name": "Wami",
+            "role": "Mangaka et designer de mode"
+          }
+        },
+        "n1-contributor-18": {
+          "type": "contributor",
+          "settings": {
+            "name": "Sêhe",
+            "role": ""
+          }
+        },
+        "n1-contributor-19": {
+          "type": "contributor",
+          "settings": {
+            "name": "Destys",
+            "role": ""
+          }
+        },
+        "n1-contributor-20": {
+          "type": "contributor",
+          "settings": {
+            "name": "Inaya",
+            "role": ""
+          }
+        },
+        "n1-contributor-21": {
+          "type": "contributor",
+          "settings": {
+            "name": "Toya K",
+            "role": ""
+          }
+        },
+        "n1-contributor-22": {
+          "type": "contributor",
+          "settings": {
+            "name": "DJ Floutee",
+            "role": ""
+          }
+        },
+        "n1-contributor-23": {
+          "type": "contributor",
+          "settings": {
+            "name": "Alexandra & Sally",
+            "role": "Feunafeu"
+          }
+        },
+        "n1-contributor-24": {
+          "type": "contributor",
+          "settings": {
+            "name": "Fakher Arfa",
+            "role": "Rédaction"
+          }
+        },
+        "n1-contributor-25": {
+          "type": "contributor",
+          "settings": {
+            "name": "Souane Said",
+            "role": "Curatrice et live reporter pour Diggers",
             "url": "https://www.instagram.com/souane.en05/"
           }
         },
-        "contributor_4h3kjC": {
+        "n1-contributor-26": {
           "type": "contributor",
           "settings": {
-            "image": "shopify://shop_images/4e4dfeb9-153f-4e1f-99c0-c23838467afa.jpg",
-            "name": "OSCAR",
-            "role": "Curateur et membre du média \"Le channel show\"",
+            "name": "Oscar Clément",
+            "role": "Curateur",
             "url": "https://www.instagram.com/oscz_music/"
+          }
+        },
+        "n1-contributor-27": {
+          "type": "contributor",
+          "settings": {
+            "name": "Matthieu Renard",
+            "role": "Rédaction"
+          }
+        },
+        "n1-contributor-28": {
+          "type": "contributor",
+          "settings": {
+            "name": "Axel Lauhon",
+            "role": "Photographe"
+          }
+        },
+        "n1-contributor-29": {
+          "type": "contributor",
+          "settings": {
+            "name": "Sokhna",
+            "role": "Photographe"
+          }
+        },
+        "n1-contributor-30": {
+          "type": "contributor",
+          "settings": {
+            "name": "Laetitia Duarte",
+            "role": "Photographe"
+          }
+        },
+        "n1-contributor-31": {
+          "type": "contributor",
+          "settings": {
+            "name": "Yohan Ndinga Ewany",
+            "role": "Photographe"
+          }
+        },
+        "n1-contributor-32": {
+          "type": "contributor",
+          "settings": {
+            "name": "Semi",
+            "role": "Photographe et réalisateur"
+          }
+        },
+        "n1-contributor-33": {
+          "type": "contributor",
+          "settings": {
+            "name": "Tété Danklou",
+            "role": "Fondateur et rédacteur en chef"
           }
         }
       },
       "block_order": [
-        "contributor-1",
-        "contributor-2",
-        "contributor-3",
-        "contributor-4",
-        "contributor_T4NqHa",
-        "contributor_EMJFjd",
-        "contributor_4h3kjC"
+        "n1-contributor-1",
+        "n1-contributor-2",
+        "n1-contributor-3",
+        "n1-contributor-4",
+        "n1-contributor-5",
+        "n1-contributor-6",
+        "n1-contributor-7",
+        "n1-contributor-8",
+        "n1-contributor-9",
+        "n1-contributor-10",
+        "n1-contributor-11",
+        "n1-contributor-12",
+        "n1-contributor-13",
+        "n1-contributor-14",
+        "n1-contributor-15",
+        "n1-contributor-16",
+        "n1-contributor-17",
+        "n1-contributor-18",
+        "n1-contributor-19",
+        "n1-contributor-20",
+        "n1-contributor-21",
+        "n1-contributor-22",
+        "n1-contributor-23",
+        "n1-contributor-24",
+        "n1-contributor-25",
+        "n1-contributor-26",
+        "n1-contributor-27",
+        "n1-contributor-28",
+        "n1-contributor-29",
+        "n1-contributor-30",
+        "n1-contributor-31",
+        "n1-contributor-32",
+        "n1-contributor-33"
       ],
       "settings": {
-        "eyebrow": "N°0 Hybridation",
+        "eyebrow": "N°1 Hybridation",
         "title": "Contributeurs",
-        "show_extracts": true
+        "show_extracts": false
       }
     }
   },
   "order": [
     "hero",
     "about",
-    "contributors"
+    "contributors_n1"
   ]
 }
