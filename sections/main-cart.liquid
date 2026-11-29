@@ -7,8 +7,8 @@
         <p class="t-subtitle">Votre panier est vide.</p>
         {%- assign first_product = collections.all.products.first -%}
         {%- if first_product -%}
-          <a href="{{ first_product.url }}" class="btn btn--primary btn--large">
-            Découvrir le N°0
+          <a href="{{ routes.root_url }}" class="btn btn--primary btn--large">
+            Découvrir le N°1
           </a>
         {%- else -%}
           <a href="{{ routes.root_url }}" class="btn btn--primary btn--large">
