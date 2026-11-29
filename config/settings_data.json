@@ -23,8 +23,8 @@
         "settings": {
           "logo_text": ".",
           "show_product_link": true,
-          "product_link_label": "N°0 Hybridation",
-          "product_link": "n-0-hybridation",
+          "product_link_label": "N°1 Hybridation",
+          "product_link": "n-01",
           "show_about_link": true,
           "about_link_label": "BLOG",
           "show_blog_link": true,
