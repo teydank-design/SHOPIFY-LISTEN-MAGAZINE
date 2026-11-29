@@ -12,7 +12,7 @@
     "hero": {
       "type": "hero",
       "settings": {
-        "hero_image": "shopify://shop_images/promo-1-1.png",
+        "hero_image": "shopify://shop_images/000014290001.jpg",
         "eyebrow": "Magazine — Édition limitée",
         "hero_title": "Listen|Magazine",
         "product": "n-01",
@@ -42,168 +42,192 @@
           "type": "contributor",
           "settings": {
             "name": "Za Kweli",
-            "role": "Auteure-compositrice, réalisatrice et danseuse"
+            "role": "Auteure-compositrice, réalisatrice et danseuse",
+            "url": ""
           }
         },
         "n1-contributor-2": {
           "type": "contributor",
           "settings": {
             "name": "Jazzflo",
-            "role": "Filmmaker, photographe, producer"
+            "role": "Filmmaker, photographe, producer",
+            "url": ""
           }
         },
         "n1-contributor-3": {
           "type": "contributor",
           "settings": {
             "name": "Kyma",
-            "role": ""
+            "role": "",
+            "url": ""
           }
         },
         "n1-contributor-4": {
           "type": "contributor",
           "settings": {
             "name": "Alexine & Maya",
-            "role": "Cofondatrices et curatrices du média NEXT2B"
+            "role": "Cofondatrices et curatrices du média NEXT2B",
+            "url": ""
           }
         },
         "n1-contributor-5": {
           "type": "contributor",
           "settings": {
             "name": "La Saomera",
-            "role": "Groupe"
+            "role": "Groupe",
+            "url": ""
           }
         },
         "n1-contributor-6": {
           "type": "contributor",
           "settings": {
             "name": "Clémence Padou",
-            "role": "Manageuse de La Saomera"
+            "role": "Manageuse de La Saomera",
+            "url": ""
           }
         },
         "n1-contributor-7": {
           "type": "contributor",
           "settings": {
             "name": "Safya & Nji",
-            "role": "R&B Experience"
+            "role": "R&B Experience",
+            "url": ""
           }
         },
         "n1-contributor-8": {
           "type": "contributor",
           "settings": {
             "name": "Armel Bizzman",
-            "role": "Meet The Bizz"
+            "role": "Meet The Bizz",
+            "url": ""
           }
         },
         "n1-contributor-9": {
           "type": "contributor",
           "settings": {
             "name": "Almighty Versa",
-            "role": "Artiste"
+            "role": "Artiste",
+            "url": ""
           }
         },
         "n1-contributor-10": {
           "type": "contributor",
           "settings": {
             "name": "David Ellena",
-            "role": "Manager d'Almighty Versa"
+            "role": "Manager d'Almighty Versa",
+            "url": ""
           }
         },
         "n1-contributor-11": {
           "type": "contributor",
           "settings": {
             "name": "Stella Francavilla",
-            "role": "Cheffe de projet d'Almighty Versa"
+            "role": "Cheffe de projet d'Almighty Versa",
+            "url": ""
           }
         },
         "n1-contributor-12": {
           "type": "contributor",
           "settings": {
             "name": "Ana",
-            "role": "Artiste"
+            "role": "Artiste",
+            "url": ""
           }
         },
         "n1-contributor-13": {
           "type": "contributor",
           "settings": {
             "name": "Celia",
-            "role": "Session 32"
+            "role": "Session 32",
+            "url": ""
           }
         },
         "n1-contributor-14": {
           "type": "contributor",
           "settings": {
             "name": "Musanga",
-            "role": "Session 32"
+            "role": "Session 32",
+            "url": ""
           }
         },
         "n1-contributor-15": {
           "type": "contributor",
           "settings": {
             "name": "Nsayee",
-            "role": ""
+            "role": "",
+            "url": ""
           }
         },
         "n1-contributor-16": {
           "type": "contributor",
           "settings": {
             "name": "Laure",
-            "role": "Diasporâs"
+            "role": "Diasporâs",
+            "url": ""
           }
         },
         "n1-contributor-17": {
           "type": "contributor",
           "settings": {
             "name": "Wami",
-            "role": "Mangaka et designer de mode"
+            "role": "Mangaka et designer de mode",
+            "url": ""
           }
         },
         "n1-contributor-18": {
           "type": "contributor",
           "settings": {
             "name": "Sêhe",
-            "role": ""
+            "role": "",
+            "url": ""
           }
         },
         "n1-contributor-19": {
           "type": "contributor",
           "settings": {
             "name": "Destys",
-            "role": ""
+            "role": "",
+            "url": ""
           }
         },
         "n1-contributor-20": {
           "type": "contributor",
           "settings": {
             "name": "Inaya",
-            "role": ""
+            "role": "",
+            "url": ""
           }
         },
         "n1-contributor-21": {
           "type": "contributor",
           "settings": {
             "name": "Toya K",
-            "role": ""
+            "role": "",
+            "url": ""
           }
         },
         "n1-contributor-22": {
           "type": "contributor",
           "settings": {
             "name": "DJ Floutee",
-            "role": ""
+            "role": "",
+            "url": ""
           }
         },
         "n1-contributor-23": {
           "type": "contributor",
           "settings": {
             "name": "Alexandra & Sally",
-            "role": "Feunafeu"
+            "role": "Feunafeu",
+            "url": ""
           }
         },
         "n1-contributor-24": {
           "type": "contributor",
           "settings": {
             "name": "Fakher Arfa",
-            "role": "Rédaction"
+            "role": "Rédaction",
+            "url": ""
           }
         },
         "n1-contributor-25": {
@@ -226,49 +250,56 @@
           "type": "contributor",
           "settings": {
             "name": "Matthieu Renard",
-            "role": "Rédaction"
+            "role": "Rédaction",
+            "url": ""
           }
         },
         "n1-contributor-28": {
           "type": "contributor",
           "settings": {
             "name": "Axel Lauhon",
-            "role": "Photographe"
+            "role": "Photographe",
+            "url": ""
           }
         },
         "n1-contributor-29": {
           "type": "contributor",
           "settings": {
             "name": "Sokhna",
-            "role": "Photographe"
+            "role": "Photographe",
+            "url": ""
           }
         },
         "n1-contributor-30": {
           "type": "contributor",
           "settings": {
             "name": "Laetitia Duarte",
-            "role": "Photographe"
+            "role": "Photographe",
+            "url": ""
           }
         },
         "n1-contributor-31": {
           "type": "contributor",
           "settings": {
             "name": "Yohan Ndinga Ewany",
-            "role": "Photographe"
+            "role": "Photographe",
+            "url": ""
           }
         },
         "n1-contributor-32": {
           "type": "contributor",
           "settings": {
             "name": "Semi",
-            "role": "Photographe et réalisateur"
+            "role": "Photographe et réalisateur",
+            "url": ""
           }
         },
         "n1-contributor-33": {
           "type": "contributor",
           "settings": {
             "name": "Tété Danklou",
-            "role": "Fondateur et rédacteur en chef"
+            "role": "Fondateur et rédacteur en chef",
+            "url": ""
           }
         }
       },
