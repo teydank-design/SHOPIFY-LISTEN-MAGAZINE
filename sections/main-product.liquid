@@ -77,7 +77,7 @@
           {%- endif -%}
         </div>
 
-        <!-- Add to cart form -->
+        {%- unless product.has_only_default_variant -%}<div data-reveal style="margin: 20px 0;"><p class="t-label" style="margin-bottom: 12px;">{{ product.options_with_values.first.name }}</p><div style="display: flex; gap: 12px; flex-wrap: wrap;">{%- for variant in product.variants -%}<a href="{{ variant.url }}" class="btn {% if variant.id == current_variant.id %}btn--primary{% else %}btn--outline{% endif %}"{% if variant.id == current_variant.id %} aria-current="true"{% endif %}>{{ variant.title }}{% unless variant.available %} (épuisé){% endunless %}</a>{%- endfor -%}</div></div>{%- endunless -%} <!-- Add to cart form -->
         <div data-reveal>
           {%- form 'product', product, id: 'product-form', novalidate: 'novalidate' -%}
             <input type="hidden" name="id" value="{{ current_variant.id }}">
