@@ -7,9 +7,9 @@
 
       <!-- Gallery — 7 cols -->
       <div class="product-gallery" style="grid-column: span 7;" data-reveal>
-        <div class="product-gallery__main" style="aspect-ratio: auto;">
+        <div class="product-gallery__main" style="aspect-ratio: 3/4;">
           <img
-            id="product-main-image" style="height: auto; display: block;"
+            id="product-main-image" style="height: 100%; object-fit: contain; display: block;"
             src="{{ product.featured_image | image_url: width: 1200 }}"
             srcset="
               {{ product.featured_image | image_url: width: 600 }} 600w,
