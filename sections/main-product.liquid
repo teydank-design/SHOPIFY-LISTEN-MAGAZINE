@@ -7,44 +7,7 @@
 
       <!-- Gallery — 7 cols -->
       <div class="product-gallery" style="grid-column: span 7;" data-reveal>
-        <div class="product-gallery__main" style="aspect-ratio: 3/4; position: relative;">{%- if product.images.size > 1 -%}<button type="button" aria-label="Image précédente" onclick="(function(b){var t=Array.prototype.slice.call(b.closest('.product-gallery').querySelectorAll('.product-gallery__thumb'));var i=t.findIndex(function(x){return x.classList.contains('is-active')});t[(i-1+t.length)%t.length].click()})(this)" style="position: absolute; left: 12px; top: 50%; transform: translateY(-50%); z-index: 2; width: 44px; height: 44px; border: 1px solid #0A0A0A; border-radius: 50%; background: #FFFFFF; color: #0A0A0A; font-size: 20px; line-height: 1;">&larr;</button><button type="button" aria-label="Image suivante" onclick="(function(b){var t=Array.prototype.slice.call(b.closest('.product-gallery').querySelectorAll('.product-gallery__thumb'));var i=t.findIndex(function(x){return x.classList.contains('is-active')});t[(i+1)%t.length].click()})(this)" style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); z-index: 2; width: 44px; height: 44px; border: 1px solid #0A0A0A; border-radius: 50%; background: #FFFFFF; color: #0A0A0A; font-size: 20px; line-height: 1;">&rarr;</button>{%- endif -%}
-          <img
-            id="product-main-image" style="height: 100%; object-fit: contain; display: block;"
-            src="{{ product.featured_image | image_url: width: 1200 }}"
-            srcset="
-              {{ product.featured_image | image_url: width: 600 }} 600w,
-              {{ product.featured_image | image_url: width: 900 }} 900w,
-              {{ product.featured_image | image_url: width: 1200 }} 1200w
-            "
-            sizes="(max-width: 768px) 100vw, 58vw"
-            alt="{{ product.featured_image.alt | default: product.title | escape }}"
-            width="800"
-            height="1067"
-            loading="eager"
-          >
-        </div>
-
-        {%- if product.images.size > 1 -%}
-          <div class="product-gallery__thumbs">
-            {%- for image in product.images limit: 8 -%}
-              <button
-                class="product-gallery__thumb {% if forloop.first %}is-active{% endif %}"
-                data-src="{{ image | image_url: width: 1200 }}"
-                data-srcset="{{ image | image_url: width: 600 }} 600w, {{ image | image_url: width: 1200 }} 1200w"
-                aria-label="Image {{ forloop.index }}"
-              >
-                <img
-                  src="{{ image | image_url: width: 300 }}"
-                  alt="{{ image.alt | escape }}"
-                  width="150"
-                  height="200"
-                  loading="lazy"
-                >
-              </button>
-            {%- endfor -%}
-          </div>
-        {%- endif -%}
-      </div>
+        <style>.lg-mosaic{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.lg-mosaic__item{overflow:hidden;aspect-ratio:3/2}.lg-mosaic__item--first{grid-column:1/-1;aspect-ratio:auto}.lg-mosaic__item img{width:100%;height:100%;object-fit:cover;display:block}.lg-mosaic__item--first img{height:auto}@media (max-width:768px){.lg-mosaic{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;-webkit-overflow-scrolling:touch}.lg-mosaic__item,.lg-mosaic__item--first{flex:0 0 86%;scroll-snap-align:center;aspect-ratio:3/4}.lg-mosaic__item img,.lg-mosaic__item--first img{height:100%;object-fit:contain}}</style><div class="lg-mosaic">{%- for image in product.images -%}<div class="lg-mosaic__item{% if forloop.first %} lg-mosaic__item--first{% endif %}"><img src="{{ image | image_url: width: 1200 }}" srcset="{{ image | image_url: width: 600 }} 600w, {{ image | image_url: width: 1200 }} 1200w" sizes="(max-width: 768px) 86vw, {% if forloop.first %}58vw{% else %}29vw{% endif %}" alt="{{ image.alt | default: product.title | escape }}" width="{{ image.width }}" height="{{ image.height }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}"></div>{%- endfor -%}</div></div>
 
       <!-- Product info — 5 cols -->
       <div class="product-info" style="grid-column: span 5; position: sticky; top: 100px;">
