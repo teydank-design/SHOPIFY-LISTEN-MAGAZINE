@@ -12,7 +12,7 @@
   --color-text-muted:  #666666;
   --color-dark:        #0A0A0A;
   --color-black:       #000000;
-  --color-accent-red:  #E5001B;
+  --color-accent-red:  currentColor;
   --color-accent-yellow: #FFE600;
 
   --font-family:       'Inter', system-ui, -apple-system, sans-serif;
